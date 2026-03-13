@@ -9,7 +9,7 @@ from .src.config import PluginConfig
     "runtime_overrides",
     "OpenAI Codex",
     "无需修改核心文件即可覆盖部分 AstrBot 运行时行为。",
-    "0.1.1",
+    "0.1.3",
     "https://github.com/OpenAI",
 )
 class RuntimeOverridesPlugin(Star):

@@ -12,6 +12,7 @@
 ## 功能说明
 
 - 支持按日志级别覆盖 WebUI 控制台颜色。
+- 支持在指定群聊中禁用主动文本回复。
 - 插件卸载时会恢复 WebUI 控制台原始颜色。
 - 不影响终端中的日志颜色显示。
 - 应用配置前会校验颜色值，避免无效配置污染运行时行为。
@@ -31,6 +32,7 @@
 ```json
 {
   "enabled": true,
+  "disabled_proactive_text_reply_groups": ["123456789", "987654321"],
   "webui_console_colors": {
     "DEBUG": "#93C5FD",
     "INFO": "#86EFAC",
@@ -43,12 +45,19 @@
 
 规则：
 
+- `disabled_proactive_text_reply_groups` 中的群号不会触发 AstrBot 的主动文本回复。
+- 这里只影响 `provider_ltm_settings.active_reply` 对应的主动文本回复逻辑。
+- 普通命令回复、`@机器人`、唤醒词回复不受影响。
 - 支持 `#RGB` 和 `#RRGGBB`
 - 留空时保留该级别的 AstrBot 默认颜色
 - 非法颜色值会被忽略，并记录警告日志
 - 仅影响 WebUI 控制台，不影响终端输出
 
 ## 版本更新说明
+
+### v0.1.2
+
+- 新增指定群聊禁用主动回复的运行时覆盖能力。
 
 ### v0.1.1
 

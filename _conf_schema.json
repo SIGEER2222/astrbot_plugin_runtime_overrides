@@ -1,44 +1,50 @@
 {
   "enabled": {
-    "description": "Enable runtime overrides",
+    "description": "启用运行时覆盖",
     "type": "bool",
     "default": true,
-    "hint": "Disable this to leave AstrBot runtime behavior unchanged."
+    "hint": "关闭后将不再覆盖 AstrBot 的任何运行时行为。"
+  },
+  "disabled_proactive_text_reply_groups": {
+    "description": "禁用主动文本回复的群聊",
+    "type": "list",
+    "default": [],
+    "hint": "填写群号后，这些群里的消息将不会触发 AstrBot 的主动文本回复。只影响 provider_ltm_settings.active_reply，不影响普通命令、@机器人、唤醒词，以及其他插件自己的表情或表情包回复。"
   },
   "webui_console_colors": {
-    "description": "WebUI console colors",
+    "description": "WebUI 控制台颜色",
     "type": "object",
-    "hint": "Use hex colors like #60A5FA. Empty values keep AstrBot defaults.",
+    "hint": "使用 #60A5FA 这样的十六进制颜色。留空则保留 AstrBot 默认颜色。",
     "items": {
       "DEBUG": {
-        "description": "DEBUG color",
+        "description": "DEBUG 颜色",
         "type": "string",
         "default": "#93C5FD",
-        "hint": "Hex color for DEBUG logs in the WebUI console."
+        "hint": "WebUI 控制台中 DEBUG 日志的颜色。"
       },
       "INFO": {
-        "description": "INFO color",
+        "description": "INFO 颜色",
         "type": "string",
         "default": "#86EFAC",
-        "hint": "Hex color for INFO logs in the WebUI console."
+        "hint": "WebUI 控制台中 INFO 日志的颜色。"
       },
       "WARNING": {
-        "description": "WARNING color",
+        "description": "WARNING 颜色",
         "type": "string",
         "default": "#FCD34D",
-        "hint": "Hex color for WARNING logs in the WebUI console."
+        "hint": "WebUI 控制台中 WARNING 日志的颜色。"
       },
       "ERROR": {
-        "description": "ERROR color",
+        "description": "ERROR 颜色",
         "type": "string",
         "default": "#FCA5A5",
-        "hint": "Hex color for ERROR logs in the WebUI console."
+        "hint": "WebUI 控制台中 ERROR 日志的颜色。"
       },
       "CRITICAL": {
-        "description": "CRITICAL color",
+        "description": "CRITICAL 颜色",
         "type": "string",
         "default": "#EF4444",
-        "hint": "Hex color for CRITICAL logs in the WebUI console."
+        "hint": "WebUI 控制台中 CRITICAL 日志的颜色。"
       }
     }
   }
