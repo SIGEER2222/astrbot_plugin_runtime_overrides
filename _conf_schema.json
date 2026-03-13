@@ -1,0 +1,45 @@
+{
+  "enabled": {
+    "description": "Enable runtime overrides",
+    "type": "bool",
+    "default": true,
+    "hint": "Disable this to leave AstrBot runtime behavior unchanged."
+  },
+  "webui_console_colors": {
+    "description": "WebUI console colors",
+    "type": "object",
+    "hint": "Use hex colors like #60A5FA. Empty values keep AstrBot defaults.",
+    "items": {
+      "DEBUG": {
+        "description": "DEBUG color",
+        "type": "string",
+        "default": "#93C5FD",
+        "hint": "Hex color for DEBUG logs in the WebUI console."
+      },
+      "INFO": {
+        "description": "INFO color",
+        "type": "string",
+        "default": "#86EFAC",
+        "hint": "Hex color for INFO logs in the WebUI console."
+      },
+      "WARNING": {
+        "description": "WARNING color",
+        "type": "string",
+        "default": "#FCD34D",
+        "hint": "Hex color for WARNING logs in the WebUI console."
+      },
+      "ERROR": {
+        "description": "ERROR color",
+        "type": "string",
+        "default": "#FCA5A5",
+        "hint": "Hex color for ERROR logs in the WebUI console."
+      },
+      "CRITICAL": {
+        "description": "CRITICAL color",
+        "type": "string",
+        "default": "#EF4444",
+        "hint": "Hex color for CRITICAL logs in the WebUI console."
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: astrbot_plugin_runtime_overrides
+display_name: Runtime Overrides
+desc: 无需修改核心文件即可覆盖 AstrBot 运行时设置，例如 WebUI 控制台颜色。
+help: |-
+  请在插件配置页面中调整本插件配置。
+  功能说明：
+  1. 支持按日志级别覆盖 WebUI 控制台颜色。
+  2. 插件卸载时恢复 WebUI 控制台原始颜色。
+  3. 不影响终端日志颜色显示。
+  4. 应用配置前会校验颜色值，避免无效配置污染运行时行为。
+
+  版本更新说明：
+  - v0.1.1: 新增独立的中英文 README，并支持点击切换语言；补充功能说明与版本更新说明；优化插件元数据文案。
+  - v0.1.0: 初始版本，支持 WebUI 控制台颜色覆盖。
+version: v0.1.1
+author: OpenAI Codex
+repo: https://github.com/OpenAI
